@@ -231,7 +231,7 @@ units.innerHTML=s;
 const stops=[
  {c:'var(--blue)',t:'Logistics Analytics Intern – Product Owner role',at:'GymBeam · 09/2026 – 12/2026',p:['Gathered and clarified requirements from logistics and other stakeholders','Prioritised by business value, managed the Jira backlog and led grooming with tech guarantors and dev owners','Prepared sprint planning with estimated tasks and saw deliverables through end to end']},
  {c:'var(--green)',t:'Ing. – Computer Systems, Networking and Telecommunications',at:'Technical University of Košice, Dept. of Computer Networks · 09/2025 – 05/2027',p:['Master\u2019s studies focused on computer and optical networks']},
- {c:'var(--amber)',t:'Bc. – Computer Systems, Networking and Telecommunications',at:'Technical University of Košice, Dept. of Computer Networks · 09/2021 – 06/2025',p:['Bachelor\u2019s degree']},
+ {c:'var(--amber)',t:'Bc. – Computer Systems, Networking and Telecommunications',at:'Technical University of Košice, Dept. of Computer Networks · 09/2021 – 06/2025',p:['Bachelor’s studies focused on computer networks']},
  {c:'var(--red)',t:'Service Technician',at:'Gnoma s.r.o. · 01/2019 – 08/2026',p:['Installed and connected IT and network components in buildings, with basic configuration','Installed and modified racks and switchboards; structured and fibre-optic cabling, network connections and commissioning','Installed and configured CCTV camera systems and related components']}
 ];
 document.getElementById('metro').innerHTML=stops.map(x=>`<div class="stop" style="--c:${x.c}"><h3>${x.t}</h3><p class="at">${x.at}</p><ul>${x.p.map(l=>`<li>${l}</li>`).join('')}</ul></div>`).join('');
