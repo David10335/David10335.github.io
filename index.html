@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dávid Andrišov portfolio</title>
+<meta name="claude:search" content="A one-page personal portfolio for recruiters: profile, work history drawn as a metro-style line, verified certifications with links, skills, a university project and contact details. Bright white page with coloured fibre-cable lines and an illustrated network rack. Also known as an online CV, résumé site or personal landing page.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e1116);--ink:light-dark(#0e1116,#eef1f5);--mute:light-dark(#4a5361,#a7b0bd);--card:light-dark(#f4f6f9,#171b22);--line:light-dark(#dde2e8,#2a303a);--red:#e6261f;--blue:light-dark(#0a5cff,#4d8bff);--amber:#ffb400;--green:#00a05a}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-weight:800;line-height:1.05;margin:0}
+h2{font-size:clamp(28px,4vw,40px);margin-bottom:24px}
+a{color:var(--blue)}
+.band{padding-block:clamp(36px,5vw,72px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid var(--ink);color:var(--ink)}
+.btn.p{background:var(--ink);color:var(--bg)}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding-inline:max(5vw,16px)}
+nav .wrap{display:flex;gap:20px;align-items:center;min-height:56px;overflow-x:auto}
+nav b{margin-right:auto;white-space:nowrap}
+nav a{color:var(--ink);text-decoration:none;font-weight:600;white-space:nowrap;font-size:15px}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(40px,6vw,64px)}
+.role{font-size:clamp(18px,2.2vw,22px);font-weight:600;margin:14px 0 18px}
+.lead{color:var(--mute);max-width:60ch;margin:0 0 24px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.avail{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.avail span{background:var(--card);border-radius:999px;padding:6px 14px;font-size:14px;font-weight:600}
+.avail i{display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--green);margin-right:8px}
+.rack{width:100%;height:auto}
+@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.rack{max-width:520px;margin:auto}}
+</style>
+<nav><div class="wrap"><b>Dávid Andrišov</b><a href="#path">Experience</a><a href="#certs">Certifications</a><a href="#skills">Skills</a><a href="#project">Project</a><a href="#contact">Contact</a></div></nav>
+
+<header class="band hero"><div class="wrap">
+  <div>
+    <h1>Bc. Dávid Andrišov</h1>
+    <p class="role">Computer networks &amp; IT infrastructure · SAP BTP Administrator · Product Owner</p>
+    <p class="lead">Master's student in Computer Networks at the Technical University of Košice with seven years of hands-on field work – racks, structured and fibre-optic cabling, network commissioning and CCTV. Most recently I led the backlog of the Logistics Analytics team at GymBeam as Product Owner, so I bring both the technical background and the stakeholder side.</p>
+    <div class="cta">
+      <a class="btn p" href="https://www.linkedin.com/in/david-andrisov1033">LinkedIn profile</a>
+      <a class="btn" href="#certs">Verified certificates</a>
+    </div>
+    <div class="avail">
+      <span><i></i>Available now · open to roles in Prague</span>
+      <span>4 days/week until May 2027</span>
+      <span>Full-time after state exams</span>
+    </div>
+  </div>
+  <svg class="rack" viewBox="0 0 520 440" role="img" aria-label="Illustration of a network rack with a patch panel, a switch and coloured fibre cables">
+    <defs>
+      <linearGradient id="metal" x1="0" x2="1"><stop offset="0" stop-color="#2b313b"/><stop offset="1" stop-color="#1a1e25"/></linearGradient>
+      <linearGradient id="unit" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a414d"/><stop offset="1" stop-color="#262b33"/></linearGradient>
+    </defs>
+    <ellipse cx="250" cy="424" rx="200" ry="12" fill="var(--line)"/>
+    <rect x="90" y="20" width="320" height="400" rx="10" fill="url(#metal)"/>
+    <rect x="104" y="34" width="292" height="372" rx="4" fill="#111418"/>
+    <rect x="104" y="34" width="4" height="372" fill="#3c4450"/>
+    <g id="units"></g>
+    <path d="M396 96 C470 100 470 180 520 190" stroke="var(--blue)" stroke-width="7" fill="none" stroke-linecap="round"/>
+    <path d="M396 112 C455 130 450 240 520 250" stroke="var(--amber)" stroke-width="7" fill="none" stroke-linecap="round"/>
+    <path d="M396 128 C440 160 430 300 520 310" stroke="var(--green)" stroke-width="7" fill="none" stroke-linecap="round"/>
+    <path d="M104 104 C40 110 40 230 0 240" stroke="var(--red)" stroke-width="7" fill="none" stroke-linecap="round"/>
+    <text x="440" y="70" font-size="14" font-weight="700" fill="var(--mute)">fibre</text>
+    <text x="4" y="290" font-size="14" font-weight="700" fill="var(--mute)">uplink</text>
+  </svg>
+</div></header>
+
+<style>
+.figs{background:var(--blue);color:#fff}
+.figs .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:24px}
+.figs b{display:block;font-size:clamp(36px,5vw,52px);line-height:1}
+.figs span{font-size:15px;opacity:.9}
+</style>
+<section class="band figs" aria-label="Key figures"><div class="wrap">
+  <div><b>7+ years</b><span>installing and commissioning networks in the field</span></div>
+  <div><b>SAP BTP</b><span>certified administrator, 2026</span></div>
+  <div><b>Ing. 2027</b><span>master's in Computer Networks, TUKE</span></div>
+  <div><b>4 languages</b><span>Slovak, Czech, English, Russian</span></div>
+</div></section>
+
+<style>
+.metro{position:relative;padding-left:44px}
+.metro::before{content:"";position:absolute;left:14px;top:8px;bottom:8px;width:8px;border-radius:4px;background:linear-gradient(var(--red),var(--amber) 40%,var(--green) 75%,var(--blue))}
+.stop{position:relative;padding-bottom:34px}
+.stop::before{content:"";position:absolute;left:-38px;top:4px;width:20px;height:20px;border-radius:50%;background:var(--bg);border:5px solid var(--c)}
+.stop h3{font-size:22px}
+.stop .at{font-weight:600;color:var(--mute);margin:4px 0 8px}
+.stop ul{margin:0;padding-left:18px;max-width:75ch}
+.stop li{margin-bottom:4px}
+</style>
+<section class="band" id="path"><div class="wrap">
+  <h2>Experience and education</h2>
+  <div class="metro" id="metro"></div>
+</div></section>
+
+<style>
+#certs{background:var(--card)}
+.cg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:18px}
+.cert{background:var(--bg);border-radius:14px;padding:22px;display:flex;flex-direction:column;gap:8px}
+.cert.top{grid-column:1/-1;background:var(--ink);color:var(--bg);flex-direction:row;flex-wrap:wrap;align-items:center;gap:20px}
+.cert.top .seal{width:84px;height:84px;flex:none}
+.cert.top div{flex:1 1 280px}
+.cert.top h3{font-size:clamp(22px,3vw,30px)}
+.cert.top a{color:var(--amber)}
+.cert h3{font-size:19px;line-height:1.2}
+.cert .who{font-size:14px;font-weight:600;color:var(--mute)}
+.cert.top .who{color:inherit;opacity:.8}
+.cert p{margin:0;font-size:15px}
+.cert a{margin-top:auto;font-weight:600}
+</style>
+<section class="band" id="certs"><div class="wrap">
+  <h2>Certifications you can verify</h2>
+  <div class="cg">
+    <article class="cert top">
+      <svg class="seal" viewBox="0 0 84 84" aria-hidden="true"><circle cx="42" cy="42" r="40" fill="var(--amber)"/><circle cx="42" cy="42" r="30" fill="none" stroke="#0e1116" stroke-width="3"/><path d="M28 43l10 10 18-20" stroke="#0e1116" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <div>
+        <span class="who">SAP · issued 23 Sep 2026 · valid until 24 Sep 2027</span>
+        <h3>SAP Certified – SAP BTP Administrator</h3>
+        <p>Administering SAP Business Technology Platform environments, and deploying and managing applications in SAP's cloud infrastructure.</p>
+        <p style="margin-top:10px"><a href="https://www.credly.com/badges/5365fac2-6fbc-4d8d-a6fb-52b032f22455">Verify on Credly</a></p>
+      </div>
+    </article>
+    <div id="certlist" style="display:contents"></div>
+  </div>
+</div></section>
+
+<style>
+.sk{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:28px 36px}
+.sk h3{font-size:19px;display:flex;align-items:center;gap:10px;margin-bottom:10px}
+.sk h3::before{content:"";width:28px;height:8px;border-radius:4px;background:var(--c)}
+.tags{display:flex;flex-wrap:wrap;gap:8px}
+.tags span{border:1.5px solid var(--line);border-radius:8px;padding:4px 10px;font-size:14px}
+.langs{margin-top:40px;display:grid;gap:12px;max-width:620px}
+.lg{display:grid;grid-template-columns:90px minmax(0,1fr) 36px;gap:12px;align-items:center;font-weight:600}
+.lg div{height:10px;border-radius:5px;background:var(--line);overflow:hidden}
+.lg div i{display:block;height:100%;background:var(--blue)}
+</style>
+<section class="band" id="skills"><div class="wrap">
+  <h2>What I work with</h2>
+  <div class="sk" id="sk"></div>
+  <div class="langs" id="langs" aria-label="Languages"></div>
+</div></section>
+
+<style>
+#project{background:var(--ink);color:var(--bg)}
+#project .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
+#project p{max-width:60ch}
+#project a{color:var(--amber);font-weight:600}
+.wave{width:100%;height:auto}
+@media(max-width:820px){#project .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="project"><div class="wrap">
+  <div>
+    <h2>University project: voice as a password</h2>
+    <p>A web app for biometric authentication by voice, built with my classmate Bc. Peter Danko for the Biometric Security Systems course at TUKE. The user records a short sentence, the app extracts basic voice features and compares them with a stored recording, then accepts or rejects the attempt. It has a simple interface anyone can use.</p>
+    <p><a href="https://github.com/David10335/hlasovy-kluc">See the code on GitHub</a></p>
+  </div>
+  <svg class="wave" viewBox="0 0 400 200" role="img" aria-label="Two voice waveforms being compared, ending in a match">
+    <g id="wv"></g>
+    <circle cx="360" cy="100" r="26" fill="var(--green)"/>
+    <path d="M347 101l9 9 17-19" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="0" y="40" font-size="14" font-weight="700" fill="currentColor" opacity=".7">enrolled sample</text>
+    <text x="0" y="190" font-size="14" font-weight="700" fill="currentColor" opacity=".7">login attempt</text>
+  </svg>
+</div></section>
+
+<style>
+#contact .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:32px;align-items:start}
+.look{background:var(--card);border-radius:14px;padding:24px}
+.look ul{margin:10px 0 0;padding-left:18px}
+.ct{display:grid;gap:14px;margin-top:20px}
+.ct div{display:grid;gap:2px}
+.ct span{font-size:14px;color:var(--mute);font-weight:600}
+.ct b{font-size:18px;overflow-wrap:anywhere}
+footer{padding:24px max(5vw,16px);border-top:1px solid var(--line);color:var(--mute);font-size:14px}
+@media(max-width:820px){#contact .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="contact"><div class="wrap">
+  <div>
+    <h2>Let's talk</h2>
+    <p class="lead" style="color:var(--mute)">I'm moving to Prague after graduation and looking for a student role now, with a path to full-time. Remote during my studies, with office visits in Prague as agreed.</p>
+    <div class="ct">
+      <div><span>Email</span><b><a href="mailto:david.andrisov@gmail.com">david.andrisov@gmail.com</a></b></div>
+      <div><span>LinkedIn</span><b><a href="https://www.linkedin.com/in/david-andrisov1033">linkedin.com/in/david-andrisov1033</a></b></div>
+      <div><span>GitHub</span><b><a href="https://github.com/David10335">github.com/David10335</a></b></div>
+      <div><span>Based in</span><b>Košice, Slovakia → Prague</b></div>
+    </div>
+  </div>
+  <div class="look">
+    <h3 style="font-size:22px">Roles I'm a good fit for</h3>
+    <ul>
+      <li>Network or IT infrastructure engineer (junior)</li>
+      <li>Project manager for network projects</li>
+      <li>SAP BTP administration and operations</li>
+      <li>IT support and technical support</li>
+      <li>Product Owner for technical or internal systems</li>
+    </ul>
+    <p style="margin:16px 0 0;font-size:15px;color:var(--mute)">Driving licence, category B.</p>
+  </div>
+</div></section>
+<footer><div class="wrap">Dávid Andrišov · Full CV available on request</div></footer>
+
+<script>
+{
+const units=document.getElementById('units');
+const cols=['#e6261f','#0a5cff','#ffb400','#00a05a','#ffffff'];
+let s='';
+const rows=[{y:48,t:'patch'},{y:88,t:'patch'},{y:128,t:'switch'},{y:180,t:'blank'},{y:214,t:'server'},{y:268,t:'server'},{y:322,t:'nvr'}];
+for(const r of rows){
+  const h=r.t==='blank'?24:r.t==='server'||r.t==='nvr'?44:32;
+  s+=`<rect x="116" y="${r.y}" width="268" height="${h}" rx="3" fill="url(#unit)"/><rect x="116" y="${r.y}" width="268" height="2" fill="#4a5361"/>`;
+  if(r.t==='patch'){for(let i=0;i<12;i++){const x=128+i*21;s+=`<rect x="${x}" y="${r.y+9}" width="14" height="12" rx="2" fill="#0b0d10"/>`;if((i*7+r.y)%3)s+=`<rect x="${x+3}" y="${r.y+11}" width="8" height="8" rx="1" fill="${cols[(i+r.y)%4]}"/>`}}
+  if(r.t==='switch'){for(let i=0;i<12;i++){const x=128+i*21;s+=`<rect x="${x}" y="${r.y+12}" width="14" height="12" rx="2" fill="#0b0d10"/><circle cx="${x+4}" cy="${r.y+7}" r="2.4" fill="${i%5===3?'#ffb400':'#00d26a'}"/>`}}
+  if(r.t==='server'){s+=`<rect x="130" y="${r.y+12}" width="150" height="6" rx="3" fill="#15181d"/><rect x="130" y="${r.y+24}" width="150" height="6" rx="3" fill="#15181d"/><circle cx="360" cy="${r.y+22}" r="4" fill="#0a5cff"/><circle cx="346" cy="${r.y+22}" r="4" fill="#00d26a"/>`}
+  if(r.t==='nvr'){s+=`<text x="130" y="${r.y+27}" font-size="13" font-weight="700" fill="#a7b0bd">CCTV NVR</text><circle cx="360" cy="${r.y+22}" r="4" fill="#e6261f"/>`}
+}
+units.innerHTML=s;
+
+const stops=[
+ {c:'var(--blue)',t:'Product Owner, Logistics Analytics',at:'GymBeam · 09/2026 – 12/2026',p:['Gathered and clarified requirements from logistics and other stakeholders','Prioritised by business value, managed the Jira backlog and led grooming with tech guarantors and dev owners','Prepared sprint planning with estimated tasks and saw deliverables through end to end']},
+ {c:'var(--green)',t:'Ing. – Computer Systems, Networking and Telecommunications',at:'Technical University of Košice, Dept. of Computer Networks · 09/2025 – 05/2027',p:['Master\u2019s studies focused on computer and optical networks']},
+ {c:'var(--amber)',t:'Bc. – Computer Systems, Networking and Telecommunications',at:'Technical University of Košice, Dept. of Computer Networks · 09/2021 – 06/2025',p:['Bachelor\u2019s degree']},
+ {c:'var(--red)',t:'Service Technician',at:'Gnoma s.r.o. · 01/2019 – 08/2026',p:['Installed and connected IT and network components in buildings, with basic configuration','Installed and modified racks and switchboards; structured and fibre-optic cabling, network connections and commissioning','Installed and configured CCTV camera systems and related components']}
+];
+document.getElementById('metro').innerHTML=stops.map(x=>`<div class="stop" style="--c:${x.c}"><h3>${x.t}</h3><p class="at">${x.at}</p><ul>${x.p.map(l=>`<li>${l}</li>`).join('')}</ul></div>`).join('');
+
+const certs=[
+ {w:'KRUGEL EXIM · 2022 – 2024 · Reg. no. SVI220025',t:'Keline® Authorized Installer – Structured Cabling',d:'Appointed installer for the Keline® structured cabling system and its system warranty.'},
+ {w:'SAP Learning · 22 Sep 2026',t:'Getting Started with Terraform on SAP BTP',d:'Infrastructure as code: setting up Terraform and provisioning infrastructure on SAP BTP.',v:'https://badger.learning.sap.com/verify/xyfic-gomuc-lunoh-vekuk-salyn'},
+ {w:'SAP Learning · 15 Aug 2026',t:'Exploring SAP Business Technology Platform',d:'Integration and extension, analytics, data management and security on SAP BTP.',v:'https://badger.learning.sap.com/verify/xubel-hecat-rifep-sahon-megap'},
+ {w:'SAP Learning · 14 Aug 2026',t:'Discovering SAP Business Technology Platform',d:'Core capabilities of SAP BTP as part of the SAP Business AI platform.',v:'https://badger.learning.sap.com/verify/xynon-vipac-molor-cigir-tekif'},
+ {w:'SAP Learning · 14 Aug 2026',t:'Exploring SAP Cloud ERP',d:'Cloud ERP deployment options, clean core, RISE and GROW with SAP, integration and extensibility.',v:'https://badger.learning.sap.com/verify/xudyp-mumyg-sulum-lehus-konus'}
+];
+document.getElementById('certlist').innerHTML=certs.map(c=>`<article class="cert"><span class="who">${c.w}</span><h3>${c.t}</h3><p>${c.d}</p>${c.v?`<a href="${c.v}">Verify badge</a>`:'<span class="who" style="margin-top:auto">Certificate available on request</span>'}</article>`).join('');
+
+const sk=[
+ {c:'var(--blue)',h:'Networking',t:['TCP/IP','IPv4 / IPv6','Subnetting','VLANs & trunking','STP','Inter-VLAN routing','OSPF','EIGRP','BGP basics','VPN','WLAN']},
+ {c:'var(--red)',h:'Optical networks',t:['PON','xWDM','Optical access networks','Fibre deployment','Fibre diagnostics']},
+ {c:'var(--amber)',h:'IT infrastructure',t:['Structured cabling','Racks & switchboards','Network commissioning','CCTV installation','Troubleshooting']},
+ {c:'var(--green)',h:'Product & project',t:['Backlog grooming','Sprint planning','Requirements analysis','Stakeholder communication','Jira','Technical documentation']},
+ {c:'var(--blue)',h:'Cloud & SAP',t:['SAP BTP administration','Terraform on SAP BTP','SAP Cloud ERP']},
+ {c:'var(--red)',h:'Programming',t:['Python','C','SQL','HTML & CSS']}
+];
+document.getElementById('sk').innerHTML=sk.map(g=>`<div style="--c:${g.c}"><h3>${g.h}</h3><div class="tags">${g.t.map(x=>`<span>${x}</span>`).join('')}</div></div>`).join('');
+
+const lg=[['Slovak','C2',100],['Czech','C1',85],['English','B2',68],['Russian','A2',34]];
+document.getElementById('langs').innerHTML=lg.map(l=>`<div class="lg"><span>${l[0]}</span><div><i style="width:${l[2]}%"></i></div><span>${l[1]}</span></div>`).join('');
+
+let w='';
+const wave=(y,col,seed)=>{let d=`M0 ${y}`;for(let x=0;x<=300;x+=6){const a=Math.sin(x*.09+seed)*Math.sin(x*.021)*38;d+=` L${x} ${(y+a).toFixed(1)}`}return `<path d="${d}" stroke="${col}" stroke-width="3" fill="none" stroke-linejoin="round"/>`};
+w+=wave(70,'var(--amber)',0)+wave(140,'var(--blue)',.35);
+w+=`<path d="M305 70 C330 70 320 100 334 100 M305 140 C330 140 320 100 334 100" stroke="currentColor" stroke-width="2" fill="none" opacity=".5"/>`;
+document.getElementById('wv').innerHTML=w;
+}
+</script>
+</body>
+</html>
